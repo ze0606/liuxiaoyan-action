@@ -1,0 +1,16 @@
+# 构建上下文里排除不需要的东西。
+#
+# 注意：docs/ 不能排除 —— 它是要烘焙进镜像的站点内容。
+# godot/ 和 web/ 只在需要重新构建 docs/learning.js 时才用到，
+# 镜像本身不需要它们（构建步骤在宿主机的 web/ 里做）。
+.godot/
+node_modules/
+web/node_modules/
+godot/
+web/
+.git/
+.gitignore
+*.md
+!README.md
+docs/screenshots/
+docs/licenses/

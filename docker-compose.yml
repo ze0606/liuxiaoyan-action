@@ -1,0 +1,43 @@
+services:
+  liuxiaoyan-action:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    image: liuxiaoyan-action:latest
+    container_name: liuxiaoyan-action
+    restart: unless-stopped
+
+    ports:
+      # HTTPS：游戏必须走安全上下文，Godot 的 getMissingFeatures() 会检查
+      # isSecureContext，纯 HTTP 下直接拒绝启动。
+      - "8443:8443"
+      # HTTP 只做跳转，方便用户输错协议时自动纠正。
+      - "8080:8080"
+
+    volumes:
+      # 自签证书由宿主机 docker/gen-cert.sh 生成，容器只读挂载。
+      # 私钥不进镜像层。
+      - ./docker/certs:/etc/nginx/certs:ro
+
+    environment:
+      TZ: Asia/Shanghai
+
+    # 这台 NAS 上 Docker 的默认地址池已经被现有容器占满了
+    # （192.168.16.0/20 ~ 192.168.240.0/20 共 15 块、172.18~172.31 共 14 块），
+    # 再建 compose 默认网络会报：
+    #   all predefined address pools have been fully subnetted
+    # 所以复用 Docker 已经分配好的默认 bridge（172.17.0.0/16），不再新建网络。
+    network_mode: bridge
+
+    # 静态站点不需要写权限
+    read_only: false
+    tmpfs:
+      - /var/cache/nginx
+      - /var/run
+      - /tmp
+
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
