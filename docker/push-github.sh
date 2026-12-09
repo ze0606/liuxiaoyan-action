@@ -1,11 +1,14 @@
 #!/usr/bin/env bash
-# 把「郑雅馨行动」仓库推送到 GitHub。
+# 把「刘晓艳行动」仓库推送到 GitHub。
 # 需要先完成授权：Settings → Agents → Tools → GitHub（device-code OAuth）
 # 本脚本不含任何 token；凭据由 OpenClaw 的 GitHub 凭据流程提供。
+#
+# 注意：本机 github.com:443 是黑洞，HTTPS 推送不可用，
+# 因此远端固定走 SSH（core.sshCommand 已指向受管部署密钥）。
 set -euo pipefail
 
 REPO_DIR="/vol8/1000/docker/liuxiaoyan-action"
-REPO_NAME="zxyuanbao/zhengyaxin-action"
+REPO_NAME="ze0606/liuxiaoyan-action"
 BRANCH="main"
 
 cd "$REPO_DIR"
@@ -21,7 +24,7 @@ echo "== 3/4 创建仓库并推送"
 if gh repo view "$REPO_NAME" >/dev/null 2>&1; then
   echo "仓库已存在，改为推送到已有仓库"
   gh repo set-default "$REPO_NAME" >/dev/null
-  git remote set-url origin "https://github.com/$REPO_NAME.git"
+  git remote set-url origin "ssh://git@github.com/$REPO_NAME.git"
 else
   gh repo create "$REPO_NAME" --public --source=. --remote=origin --push
 fi
