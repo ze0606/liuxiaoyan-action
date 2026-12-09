@@ -1036,7 +1036,7 @@ func _draw() -> void:
 		"voices": draw_voice_library()
 	draw_communications()
 	if page=="battle" and ChoiceUI.active(self):ChoiceUI.draw(self)
-	text_at("郑雅馨行动  /  四级 · 六级 · 考研",32,711,11,T.MUTED)
+	text_at("刘晓艳行动  /  四级 · 六级 · 考研",32,711,11,T.MUTED)
 	text_at("ESC 暂停 / 返回       F11 全屏",1006,711,11,T.MUTED)
 
 func draw_communications() -> void:

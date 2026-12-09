@@ -24,7 +24,7 @@
 
 内置 image_gen 新生成两套 2×2 透明图集：侧向朝右的弧形护盾、亮尖朝右/拖尾朝后的飞行弹头。提示词和完整处理记录分别在 `assets/fx/shield-v27/`、`assets/fx/direction-v27/`；旧盾面与旧火光保留但不再用于对应运行效果。底部技能图标和人物 GIF 未改。枪口短火花复用原有生成的径向火花，和飞行弹头分层显示。
 
-项目名称按用户要求保留“刘晓燕行动”。检索资料中的老师通常写作“郑雅馨”。项目是二创原型，生成图不代表本人或《三角洲行动》官方参与。
+项目名称按用户要求保留“刘晓燕行动”。检索资料中的老师通常写作“刘晓艳”。项目是二创原型，生成图不代表本人或《三角洲行动》官方参与。
 
 ## 实际使用素材
 
@@ -44,13 +44,13 @@
 ## 参考来源
 
 1. 用户上传形象：`assets/references/user-mentor-reference.png`。
-2. 郑雅馨尬笑与课堂梗图资料：[BB姬 / 新浪文章](https://k.sina.com.cn/article_5938544491_161f6ff6b00102jzjs.html)。下载留存 smile / reactions 两张作为参考，没有直接用作游戏立绘。
+2. 刘晓艳尬笑与课堂梗图资料：[BB姬 / 新浪文章](https://k.sina.com.cn/article_5938544491_161f6ff6b00102jzjs.html)。下载留存 smile / reactions 两张作为参考，没有直接用作游戏立绘。
 3. 课堂表情截图：[图片来源](https://i2.hdslb.com/bfs/archive/58fafa618d75d090f1d8f55f976fec4debc98f95.jpg)，检索入口为 [表情资料页](https://ecywang.com/pic/%E5%88%98%E6%99%93%E8%89%B3%E8%80%81%E5%B8%88%E8%A1%A8%E6%83%85%E5%8C%85/)。后由用户指定形象替代。
 4. 阿萨拉兵种参考：[三角洲行动官方 TapTap 图鉴](https://www.taptap.cn/moment/588731281915773370)，原图保存在 `delta-asara.jpg`。
 5. 哈夫克兵种参考：[三角洲行动官方账号 / 小米游戏中心图鉴](https://game.xiaomi.com/viewpoint/1543075652_1733220000177_16)，原图保存在 `delta-haavk.jpg`。
 6. 干员图与头像：[三角洲 Garena 官方网站](https://deltaforce.garena.com/en/?redirect=0)。图片位于 `https://web.df.garena.com/02_h5/240923_official_website/en/pc/operator_bg_01.jpg` 至 `06.jpg`，头像为同目录 `operator_list_01.jpg` 至 `06.jpg`。资料核对：[官方宇宙 / 干员介绍](https://www.playdeltaforce.com/en/universe/)。
 7. 实际大厅参考：[TapTap 大厅截图](https://www.taptap.cn/moment/807716240205284338)；特战干员页：[TapTap 界面截图](https://www.taptap.cn/moment/629648909102219410)；配装布局：[配装界面说明](https://shouji.vmos.cn/guides/sjz/63251.html)。这些截图仅作为布局参考，不直接作为游戏 UI 背景。
-8. 用户指定原声：[挨骂纯享版（八）德穆兰限定版](https://www.bilibili.com/video/BV1hTnb6XEju/)，本版剪辑 12 段原有视频音轨；另导入用户本地“郑雅馨_30组梗图与原声”的全部 30 段音频及 30 张图片，本地清单记录来源为 [晓艳教英语 / 你可能没见过我，但一定听过我的声音](https://www.bilibili.com/video/BV16iEFzYEm2/)。只统一音量和游戏播放格式，保留源音色、语气、背景声音及已有音效。当前使用全部 42 段原声，旧版合成音频不再启用。字幕在原音频上对齐，来源、截取位置与时间点见 `assets/voice/manifest.json`；30 张截图用于游戏内“原声库”。
+8. 用户指定原声：[挨骂纯享版（八）德穆兰限定版](https://www.bilibili.com/video/BV1hTnb6XEju/)，本版剪辑 12 段原有视频音轨；另导入用户本地“刘晓艳_30组梗图与原声”的全部 30 段音频及 30 张图片，本地清单记录来源为 [晓艳教英语 / 你可能没见过我，但一定听过我的声音](https://www.bilibili.com/video/BV16iEFzYEm2/)。只统一音量和游戏播放格式，保留源音色、语气、背景声音及已有音效。当前使用全部 42 段原声，旧版合成音频不再启用。字幕在原音频上对齐，来源、截取位置与时间点见 `assets/voice/manifest.json`；30 张截图用于游戏内“原声库”。
 
 原参考图和视频音轨的权利归原作者；未将搜索到的素材视为公共领域。正式商用发行需要另行确认相应素材和形象使用权限。视频原声字幕对应现有片段，不将编辑后视频中的话语视为相关人物对本项目的真实发言或背书。
 
@@ -63,7 +63,7 @@
 
 ## 本轮新增声音
 
-- 用户文件 `英语属于郑雅馨.mp3`：原文件按字节保留，另转换 OGG，配文“天空属于哈夫克，英语属于郑雅馨”。用于开场及语音库。
+- 用户文件 `英语属于刘晓艳.mp3`：原文件按字节保留，另转换 OGG，配文“天空属于哈夫克，英语属于刘晓艳”。用于开场及语音库。
 - 18 条考研新台词：使用上述德穆兰视频 38.13–54.22 秒音色参考，经 Qwen 音色复刻与语音合成生成。是游戏新台词，不是源视频原话；播放清单以 `reference_synthesis` 标识。
 - 17 个游戏音效来自 Kenney 的 Interface Sounds、Impact Sounds、Digital Audio（CC0）以及 Vincent Sevedge 的枪声素材。后者下载包内写有 CC BY 3.0，因此保留署名并按该许可证附说明；页面标注差异见 `assets/sfx/SOURCE.md`。剪短、单声道、归一音量并制作为 OGG，连射由三段原枪声拼接。具体素材文件、作者、许可证见 `assets/sfx/manifest.json` 和 `licenses/`。
 - 单词朗读优先复用原有 WAV，其余使用系统已安装的英语 TTS；不需要在线账号。

@@ -90,8 +90,8 @@ function httpJson(path) {
         marks: (window.WordPerf&&window.WordPerf.events||[]).map(e=>e.name),
         wordGame: (window.WordGame&&window.WordGame.status)?window.WordGame.status():'n/a',
         ls: Object.keys(localStorage),
-        bodyHasOld: document.body.innerText.includes('刘晓艳'),
-        bodyHasNew: document.body.innerText.includes('郑雅馨'),
+        bodyHasStale: document.body.innerText.includes('郑雅馨'),
+        bodyHasNew: document.body.innerText.includes('刘晓艳'),
       })`, returnByValue: true,
     });
     return JSON.parse(r.result.value);
@@ -127,9 +127,9 @@ function httpJson(path) {
     '页面加载成功(非错误页)': !before.href.startsWith('chrome-error'),
     'isSecureContext=true': before.sec === true,
     '引擎已就绪(hasEngine)': before.status && before.status.includes('整备') || before.status === '整备完成',
-    'title 已是新名': before.title === '郑雅馨行动',
-    'h1 已是新名': before.h1 === '郑雅馨行动',
-    'body 无旧名': before.bodyHasOld === false,
+    'title 已是新名': before.title === '刘晓艳行动',
+    'h1 已是新名': before.h1 === '刘晓艳行动',
+    'body 无旧名': before.bodyHasStale === false,
     'body 含新名': before.bodyHasNew === true,
     'canvas 已创建': after.canvas !== 'none',
     '游戏帧在跑': (after.marks || []).some((m) => String(m).startsWith('frame:')),

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Apply the 刘晓艳 -> 郑雅馨 rename to the published Web build.
+"""Apply the 郑雅馨 -> 刘晓艳 rename to the published Web build.
 
 Steps:
   1. patch the Godot PCK inside docs/data.<hash>.data (rename inside the pack)
@@ -9,13 +9,13 @@ Steps:
   5. rewrite docs/release.json title
   6. patch the source tree under godot/ for future rebuilds
 
-Everything is verified: no old name may remain anywhere.
+Everything is verified: no stale name may remain anywhere.
 """
 import gzip, hashlib, io, json, os, re, struct, subprocess, sys
 
 ROOT = '/vol8/1000/docker/liuxiaoyan-action'
-OLD = '刘晓艳'
-NEW = '郑雅馨'
+OLD = '郑雅馨'
+NEW = '刘晓艳'
 OLD_B = OLD.encode()
 NEW_B = NEW.encode()
 assert len(OLD_B) == len(NEW_B) == 9, 'names must be equal length in UTF-8'

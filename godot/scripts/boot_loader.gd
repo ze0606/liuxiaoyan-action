@@ -94,7 +94,7 @@ func _show_official_start() -> void:
 	content.add_theme_constant_override("separation", T.GAP)
 	panel.add_child(content)
 	var title := Label.new()
-	title.text = "郑雅馨行动"
+	title.text = "刘晓艳行动"
 	title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	title.add_theme_font_size_override("font_size", T.FONT_TITLE)
 	title.add_theme_color_override("font_color", T.TEXT)

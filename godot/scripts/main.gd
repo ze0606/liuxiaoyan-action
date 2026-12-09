@@ -1,4 +1,4 @@
-# 郑雅馨行动 · Git源宝团队制作
+# 刘晓艳行动 · Git源宝团队制作
 # Copyright (c) 2026 Git源宝团队。详见 res://COPYRIGHT.md。
 extends Control
 
@@ -392,9 +392,9 @@ func _draw() -> void:
 	draw_rect(Rect2(0,0,1280,64),T.DEEP)
 	draw_line(Vector2(32,63),Vector2(1248,63),T.EDGE)
 	if page == "home":
-		text_at("郑雅馨行动", 32, 41, T.FONT_LABEL)
+		text_at("刘晓艳行动", 32, 41, T.FONT_LABEL)
 		text_at("战术学习终端", 160, 39, T.FONT_SMALL, T.MUTED)
-	else: text_at("郑雅馨行动  /  " + {"map":"远征航路","battle":"拼写交战","collection":"词汇仓库","spirits":"出战搭配","arsenal":"补给整备","result":"战后报告"}.get(page,""),148,39,T.FONT_BODY)
+	else: text_at("刘晓艳行动  /  " + {"map":"远征航路","battle":"拼写交战","collection":"词汇仓库","spirits":"出战搭配","arsenal":"补给整备","result":"战后报告"}.get(page,""),148,39,T.FONT_BODY)
 	text_at("本地已连接" if bridge and bridge.ready_to_play else "正在连接…", 875, 38, T.FONT_SMALL, T.GREEN if bridge and bridge.ready_to_play else T.ORANGE)
 	for i in 4: draw_rect(Rect2(1165+i*6,35-i*4,3,6+i*4),T.GREEN)
 	draw_rect(Rect2(1204,23,30,16),T.MUTED,false,1)
@@ -416,7 +416,7 @@ func _draw() -> void:
 	text_at("英语总监",154,T.DIALOG_Y+26,T.FONT_SMALL,T.ORANGE)
 	text_at(mentor_text.substr(0,int(mentor_visible)),154,T.DIALOG_Y+57,T.FONT_BODY,T.TEXT,1066)
 	draw_line(Vector2(32,688),Vector2(1248,688),T.EDGE)
-	text_at("郑雅馨行动  /  英语总监坐镇",32,709,T.FONT_MICRO,T.MUTED)
+	text_at("刘晓艳行动  /  英语总监坐镇",32,709,T.FONT_MICRO,T.MUTED)
 	text_at("Esc 暂停 / 返回    F11 全屏    1280 × 720",898,709,T.FONT_MICRO,T.MUTED,-1,true)
 	if not error_text.is_empty():
 		panel(Rect2(350,66,580,56),T.DEEP,T.RED)
@@ -426,7 +426,7 @@ func _draw() -> void:
 func draw_home() -> void:
 	text_at("远征基地 / 01",48,112,T.FONT_SMALL,T.ORANGE)
 	text_at("XIAOYAN / OPS",48,185,T.FONT_TITLE,T.ORANGE,-1,true)
-	text_at("郑雅馨行动",46,250,T.FONT_HERO)
+	text_at("刘晓艳行动",46,250,T.FONT_HERO)
 	text_at("把每一个词，打进记忆。",48,278,T.FONT_BODY,T.MUTED)
 	panel(Rect2(380,96,596,470),T.DEEP)
 	backdrop(Rect2(382,150,592,416))

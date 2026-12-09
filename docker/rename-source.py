@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rename 刘晓艳 -> 郑雅馨 across the Godot source tree.
+"""Rename 郑雅馨 -> 刘晓艳 across the Godot source tree.
 
 The published build ships as a compiled PCK; this keeps the source in sync so a
 future re-export produces the same name. The mp3 asset file is renamed too,
@@ -9,8 +9,8 @@ matching md5-based import path (Godot derives <name>-<md5(res://path)>.ext).
 import hashlib, os, re, sys, shutil
 
 ROOT = '/vol8/1000/docker/liuxiaoyan-action/godot'
-OLD = '刘晓艳'
-NEW = '郑雅馨'
+OLD = '郑雅馨'
+NEW = '刘晓艳'
 OLD_B = OLD.encode()
 NEW_B = NEW.encode()
 
